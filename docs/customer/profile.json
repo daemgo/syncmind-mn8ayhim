@@ -1,167 +1,161 @@
 {
-  "profile": {
-    "companyName": "宜昌长机科技有限责任公司",
-    "shortName": "长机科技",
-    "isListed": false,
-    "stockCode": "",
-    "website": "https://www.cjmt.com.cn/",
-    "industry": "装备制造",
-    "subIndustry": "机床工具/齿轮加工装备",
-    "scale": "中型企业",
-    "mainBusiness": "数控齿轮加工机床研发制造",
-    "products": [
-      { "name": "数控插齿机", "description": "工信部认定单项冠军产品，覆盖Φ120mm-Φ5000mm全系列" },
-      { "name": "数控滚齿机", "description": "加工直径Φ500mm-Φ6000mm，适用于能源、交通、重型机械" },
-      { "name": "数控铣齿机", "description": "加工直径Φ800mm-Φ8000mm，适用于风电、回转支承、矿山机械" },
-      { "name": "齿条加工设备", "description": "齿条插齿/铣齿/磨齿机，适用于工程机械、电梯、汽车转向器" },
-      { "name": "刮齿机系列", "description": "高效率新型制齿设备，比插齿快3-5倍" }
+  "id": "jiadian-tech-2026",
+  "companyName": "嘉点科技（武汉）有限公司",
+  "shortName": "嘉点科技",
+  "registeredName": "嘉点科技（武汉）有限公司",
+  "website": "www.just-digital.cn",
+  "industry": "软件和信息技术服务业",
+  "subIndustry": "信息技术咨询服务",
+  "scale": "小型（17人）",
+  "stage": "早期成长阶段",
+  "type": "创业型组织",
+  "rating": "B",
+  "tags": [
+    "高新技术企业",
+    "科技型中小企业",
+    "软件著作权9项",
+    "参保17人",
+    "科创分58"
+  ],
+  "priority": "中",
+  "products": [
+    { "name": "人工智能公共服务平台", "description": "技术咨询服务", "category": "技术服务", "features": [], "targetUsers": ["政企客户"] },
+    { "name": "大数据服务", "description": "数据处理与分析", "category": "数据服务", "features": [], "targetUsers": ["中型企业"] },
+    { "name": "信息系统集成服务", "description": "系统集成与运维", "category": "系统集成", "features": [], "targetUsers": ["政企客户"] },
+    { "name": "物联网应用服务", "description": "物联网技术服务", "category": "物联网", "features": [], "targetUsers": ["中型企业"] }
+  ],
+  "mainBusiness": "网络技术服务、人工智能平台咨询、大数据服务、软件开发、信息系统集成与运维、物联网技术服务",
+  "targetCustomers": ["政企客户", "中型企业"],
+  "businessModel": "项目制交付 + 技术服务",
+  "techStack": {
+    "current": [],
+    "inferred": ["AI平台", "大数据处理", "物联网技术"],
+    "maturity": "中",
+    "direction": "数字化解决方案"
+  },
+  "strategy": {
+    "phase": "扩张强化期",
+    "growthStage": "销售岗位密集招聘，交付工程师招聘，业务量和客户需求在增长",
+    "competitivePosition": "区域小型技术服务商",
+    "digitalMaturity": "中",
+    "analysisPath": "A|B+|B",
+    "informationQuality": "65%",
+    "expansionSignals": [
+      "销售岗位密集招聘：软件销售、客户经理、大客户销售",
+      "交付工程师岗位招聘"
     ],
-    "targetCustomers": [
-      "风电装备制造",
-      "工程机械企业",
-      "汽车转向器厂商",
-      "回转支承制造",
-      "矿山冶金企业",
-      "电梯制造行业"
+    "contractionSignals": [],
+    "riskSignals": [
+      "成立4年人员规模仅17人，扩张速度缓慢"
+    ]
+  },
+  "painPoints": [
+    { "category": "客户管理", "description": "销售岗位密集招聘但人员规模小，客户信息可能分散，销售过程不透明", "severity": "中", "source": "推断" },
+    { "category": "交付管理", "description": "交付工程师岗位招聘，说明需求变更频繁、交付延期或验收扯皮", "severity": "高", "source": "推断" },
+    { "category": "知识管理", "description": "小型科技公司经验在个人脑中，新人培养慢，重复造轮子", "severity": "中", "source": "推断" },
+    { "category": "项目管理", "description": "17人团队多项目并行，可能存在资源冲突、进度不透明", "severity": "中", "source": "推断" },
+    { "category": "回款管理", "description": "项目制交付存在账期长、回款难跟踪的风险", "severity": "低", "source": "推断" }
+  ],
+  "requirements": [],
+  "opportunities": [
+    { "area": "客户管理", "description": "销售团队扩张期，引入CRM可统一客户信息、透明销售漏斗", "valueProp": "销售效率提升", "likelihood": "高" },
+    { "area": "交付管理", "description": "交付压力大的现状下，需求管理工具和交付看板可显著提升交付效率", "valueProp": "交付管理优化", "likelihood": "高" },
+    { "area": "知识管理", "description": "技术团队规模增长中，知识库和文档协作可加速新人培养", "valueProp": "知识沉淀复用", "likelihood": "中" }
+  ],
+  "contacts": [],
+  "budget": {
+    "range": "未知",
+    "deliveryTime": "未知",
+    "paymentCycle": "未知",
+    "decisionCycle": "未知",
+    "intentionLevel": 0,
+    "stage": "初步接触"
+  },
+  "decision": {
+    "makers": ["黄中军（创始人/法人）"],
+    "influencers": ["技术负责人", "销售负责人"],
+    "blockers": [],
+    "criteria": [],
+    "timeline": "决策链短，创始人直接参与关键项目决策"
+  },
+  "tracking": {
+    "status": "初步跟进",
+    "stage": "新客户",
+    "nextAction": "联系创始人黄中军或技术负责人",
+    "lastUpdate": "2026-03-27",
+    "touchpoints": []
+  },
+  "metadata": {
+    "createdAt": "2026-03-27T00:00:00.000Z",
+    "updatedAt": "2026-03-27T00:00:00.000Z",
+    "createdBy": "AI",
+    "version": "1.0",
+    "sources": ["天眼查", "招聘平台", "工商信息"],
+    "confidence": 65,
+    "notes": "2021年成立的武汉小型软件技术服务企业，专注于数字化解决方案，人员规模17人，注册资本1000万，高新技术企业认证。无诉讼、失信、被执行、行政处罚、经营异常等负面记录。"
+  },
+  "organization": {
+    "type": "创业型组织",
+    "decisionChain": "创始人（黄中军）拍板 → 技术负责人评估 → 销售负责人跟进",
+    "keyPersons": [
+      { "name": "黄中军", "title": "法定代表人" },
+      { "name": null, "title": "技术负责人 [待确认]" },
+      { "name": null, "title": "销售负责人 [待确认]" }
     ],
-    "businessModel": "B2B装备制造+售后技术服务",
-    "rating": "A",
-    "tags": [
-      "国家级专精特新重点小巨人",
-      "国家级单项冠军",
-      "高新技术企业",
-      "国家机床工具行业重点骨干企业",
-      "湖北省工程技术研究中心",
-      "两化融合示范企业",
-      "DCMM数据管理能力认证",
-      "智能制造国家队"
-    ],
-    "summary": "国家机床工具行业重点骨干企业，专业生产全系列数控插齿机、滚齿机、铣齿机等制齿设备，是中国唯一的全系列和最大型插齿机制造基地",
-
-    "registration": {
-      "foundedDate": "1968年（前身为长江机床厂）",
-      "registeredCapital": "1460万人民币",
-      "paidInCapital": "",
-      "ownershipType": "国有背景改制企业[假设待验证]",
-      "branches": {
-        "count": "",
-        "locations": []
-      },
-      "legalRisks": "无",
-      "operatingAnomalies": "无",
-      "penalties": "无",
-      "summary": "从1968年长江机床厂演变至今，超50年行业积淀；总资产5亿余元但注册资本仅1460万；净资产4.2亿占总资产84%显示资产结构健康，负债率低"
-    },
-
-    "policyAnalysis": {
-      "isSpecialized": true,
-      "isDigitalTransformation": true,
-      "isESG": false,
-      "isHighTech": true,
-      "policySupportLevel": "高：国家级专精特新小巨人+单项冠军+智能制造国家队",
-      "leverageStrategy": "依托国家级示范企业身份，对接工信部智能制造试点政策；利用DCMM认证基础推进数据治理项目"
-    },
-
-    "timing": {
-      "currentPhase": "数字化深化与智能制造升级期",
-      "evidence": "2025年通过DCMM数据管理能力贯标认证；获评湖北省两化融合示范企业；2025-2026校招扩招配合业务扩张",
-      "entryStrategy": "趁DCMM认证后数据管理意识觉醒期切入，推荐数据驱动的生产/质量/设备一体化方案；可对接西门子生态降低准入门槛"
-    },
-
-    "creditRisk": {
-      "legalRisk": "低：无诉讼、失信、行政处罚记录",
-      "operationalRisk": "低：AAA级银行资信，净资产4.2亿资产结构健康",
-      "creditRating": "AAA",
-      "warnings": [],
-      "salesAdvice": "资信优质，可放心合作；决策链较规范需从技术部门切入"
-    },
-
-    "organization": {
-      "type": "职业化管理+国有背景[假设待验证]",
-      "decisionChain": "技术部门提出需求→生产/质量部门会签→采购部门评估→高层审批决策[假设待验证]",
-      "keyPersons": [
-        { "name": "叶又生", "title": "董事长" },
-        { "name": "唐兆庆", "title": "总经理" },
-        { "name": "钟瑞龄", "title": "总工程师" },
-        { "name": "瞿祖训", "title": "副总经理（生产）" },
-        { "name": "胡天明", "title": "副总经理" },
-        { "name": "段作东", "title": "董事、党委书记" },
-        { "name": "彭玲", "title": "董事" },
-        { "name": "戴圣荣", "title": "董事" }
-      ],
-      "salesStrategy": "从技术切入，强调智能制造升级与数据管理能力契合其国家级示范企业定位；推荐DCMM数据管理、生产追溯、质量管控类方案；重视西门子等国际品牌背书"
-    },
-
-    "strategy": {
-      "phase": "数字化深化与智能制造升级期",
-      "growthStage": "扩张期：2025-2026校招扩招，总装车间设备升级",
-      "competitivePosition": "国内插齿机细分领域第一",
-      "digitalMaturity": "中高：已通过DCMM认证，两化融合示范企业",
-      "analysisPath": "A+B",
-      "informationQuality": "75%",
-      "expansionSignals": [
-        "2025-2026校园招聘正在进行中",
-        "总装车间已完成设备调试与检验阶段升级"
-      ],
-      "contractionSignals": [],
-      "riskSignals": []
-    },
-
-    "techStack": {
-      "current": [],
-      "inferred": ["西门子数控系统", "DCMM数据管理"],
-      "maturity": "中",
-      "direction": "数据驱动+智能制造"
-    },
-
-    "keyMetrics": [
-      { "name": "总资产", "value": "5亿余元" },
-      { "name": "净资产", "value": "超4.2亿元" },
-      { "name": "占地面积", "value": "24万平米" },
-      { "name": "厂房面积", "value": "15万平米" }
-    ],
-
-    "painPoints": [
-      { "area": "生产管理", "description": "多品种小批量定制化生产，排产复杂，进度跟踪依赖人工[假设待验证]", "severity": "中" },
-      { "area": "质量管理", "description": "关键工序依赖工人经验，质量一致性难以保障，客诉追溯困难[假设待验证]", "severity": "高" },
-      { "area": "设备管理", "description": "恒温装配、整机联机等关键设备维护依赖经验，预测性维护能力不足[假设待验证]", "severity": "中" },
-      { "area": "成本核算", "description": "定制化产品成本核算复杂，报价缺乏数据支撑，利润空间不透明[假设待验证]", "severity": "中" },
-      { "area": "供应链管理", "description": "关键部件供应商筛选严格，但供应商质量追溯和协同管理仍需提升[假设待验证]", "severity": "中" }
-    ],
-
-    "opportunities": [
-      { "area": "智能制造升级", "description": "依托智能制造国家队和两化融合示范企业身份，推进MES/APS/数字孪生项目", "likelihood": "高" },
-      { "area": "数据治理深化", "description": "基于DCMM认证基础，扩展数据中台、BI分析、预测性维护应用", "likelihood": "中" },
-      { "area": "质量管理升级", "description": "结合严格制件和恒温装配工艺要求，建设QMS和全流程追溯系统", "likelihood": "高" }
-    ],
-
-    "hiring": {
-      "keySignals": [
-        "2026校园招聘正在进行中，显示企业处于人才扩张期",
-        "关键技术工人送德国西门子培训认证，重视高端技能人才培养"
-      ]
-    },
-
-    "competition": {
-      "industryRank": "国内插齿机细分领域第一",
-      "marketShare": "中国唯一的全系列和最大型插齿机制造基地",
-      "mainCompetitors": ["重庆机床集团", "南京二机床", "Gleason", "Liebherr"],
-      "knownClients": []
-    },
-
-    "salesGuide": null,
-    "requirements": null,
-    "contacts": [],
-    "tracking": null,
-    "budget": null,
-
-    "metadata": {
-      "createdAt": "2025-03-25T00:00:00.000Z",
-      "updatedAt": "2025-03-25T10:00:00.000Z",
-      "createdBy": "AI",
-      "version": "1.1",
-      "sources": ["https://www.cjmt.com.cn/", "宜昌市总工会官网", "媒体公开报道"],
-      "confidence": 85
-    }
-  }
+    "salesStrategy": "小型创业公司决策链短，创始人直接参与关键项目决策。建议从创始人或技术负责人切入，强调产品/服务能快速带来业务增长或解决交付痛点"
+  },
+  "policyAnalysis": {
+    "isSpecialized": false,
+    "isDigitalTransformation": false,
+    "isESG": false,
+    "isHighTech": true,
+    "policySupportLevel": "中：高新技术企业、科技型中小企业，科创分58",
+    "leverageStrategy": "依托高新技术企业和科技型中小企业资质，对接相关科技创新政策"
+  },
+  "creditRisk": {
+    "legalRisk": "低：无诉讼、失信、行政处罚记录",
+    "operationalRisk": "低：无经营异常、股权冻结等情况",
+    "creditRating": "B",
+    "warnings": [],
+    "salesAdvice": "成立仅4年小型公司，资信尚可但需关注现金流；决策链短适合快速推进"
+  },
+  "registration": {
+    "registeredName": "嘉点科技（武汉）有限公司",
+    "registeredCapital": "1000万人民币",
+    "paidInCapital": null,
+    "establishedDate": "2021-05-12",
+    "legalRepresentative": "黄中军",
+    "businessStatus": "存续",
+    "shareholders": ["黄中军（关联企业3）"],
+    "branchCount": 0,
+    "interpretation": "成立仅4年的小型科技公司，注册资本1000万但实缴未披露，参保人数17人，属于早期成长阶段。无对外投资、无分支机构，业务聚焦本地",
+    "organizationType": "创始人控股型",
+    "keyFindings": [
+      "成立4年人员规模仅17人，扩张速度缓慢，可能受限于市场或资金",
+      "无对外投资和分支机构，业务聚焦武汉本地，尚未区域扩张",
+      "9项软件著作权显示技术积累，但无专利可能技术壁垒不高"
+    ]
+  },
+  "hiring": {
+    "keySignals": [
+      "招聘岗位：软件销售5-10k、客户经理6-12k、大客户销售6-11k、交付工程师5-8k",
+      "销售岗位密集，说明处于业务拓展期，需要加强市场获客",
+      "交付工程师岗位招聘，说明项目交付压力大或交付能力待提升"
+    ]
+  },
+  "competition": {
+    "industryRank": null,
+    "marketShare": null,
+    "mainCompetitors": [],
+    "knownClients": []
+  },
+  "salesGuide": null,
+  "keyMetrics": [
+    { "name": "参保人数", "value": "17人" },
+    { "name": "成立时间", "value": "2021-05-12" },
+    { "name": "注册资本", "value": "1000万人民币" },
+    { "name": "科创分", "value": "58" },
+    { "name": "软件著作权", "value": "9项" },
+    { "name": "营收规模", "value": "千万级区间 [假设待验证]" }
+  ]
 }
